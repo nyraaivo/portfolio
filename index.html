@@ -1,201 +1,232 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Srinivas Velpula | AI Agent Builder & Tech Influencer</title>
-    <meta name="description"
-        content="Portfolio of Srinivas Velpula - AI Agent Builder, Content Creator, and Personal Brand Promotor.">
-
+    <title>SMD Technical Services L.L.C | Top Maintenance & Contracting in Dubai</title>
+    <meta name="description" content="SMD TECHNICAL SERVICES L.L.C offers premier HVAC, Electromechanical, Painting, Tiling, and Masonry services in Dubai. Professional and reliable technical services.">
+    
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <a href="#" class="logo">Srinivas<span class="gradient-text">.AI</span></a>
-            <div class="nav-links">
-                <a href="#home" class="nav-link">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#expertise" class="nav-link">Expertise</a>
-                <a href="#portfolio" class="nav-link">Portfolio</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
-            <!-- Mobile Menu Toggle could go here -->
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                SMD <span>Technical Services</span>
+            </a>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="industries.html" class="nav-link">Industries</a></li>
+                    <li><a href="contact.html" class="nav-link btn btn-primary" style="color: var(--color-primary);">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    &#9776;
+                </div>
+            </nav>
         </div>
-    </nav>
+    </header>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-bg"></div>
+    <section class="hero">
+        <div class="hero-overlay"></div>
         <div class="container hero-content">
-            <h1 class="fade-in-up">Hi, I'm <span class="gradient-text">Srinivas Velpula</span></h1>
-            <h2 class="fade-in-up delay-100">I am a <span id="typewriter"></span><span class="cursor">|</span></h2>
-            <div class="fade-in-up delay-200">
-                <a href="#portfolio" class="btn">View My Work</a>
-                <a href="#contact" class="btn btn-outline">Let's Connect</a>
+            <h1>Building Trust Through <br><span class="text-secondary">Excellence & Precision</span></h1>
+            <p>Your premier partner for Air Conditioning, Electromechanical, and General Maintenance services in Dubai. Quality workmanship guaranteed.</p>
+            <div class="hero-btns">
+                <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+                <a href="services.html" class="btn btn-outline">Our Services</a>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
+    <!-- Services Highlight -->
+    <section class="section-padding">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-img">
-                    <!-- Placeholder for User Image -->
-                    <i class="fa-solid fa-user-astronaut" style="font-size: 5rem; color: var(--text-secondary);"></i>
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <h2>Our Expertise</h2>
+                <p class="text-secondary" style="font-weight: 600; text-transform: uppercase;">Professional Technical Solutions</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">❄️</div>
+                    <h3>AC & Ventilation</h3>
+                    <p>Complete installation, filtration, and maintenance for HVAC systems.</p>
                 </div>
-                <div class="about-text">
-                    <p>I am a passionate <strong>Tech Geek</strong> and <strong>Content Creator</strong> dedicated to
-                        exploring the frontiers of Artificial Intelligence.</p>
-                    <p>My mission is to leverage AI to build intelligent agents, create compelling video content, and
-                        help individuals and businesses amplify their personal brand. With a deep love for technology
-                        and storytelling, I bridge the gap between complex AI systems and engaging real-world
-                        applications.</p>
-                    <p>Whether it's building the next generation of AI agents or influencing the tech community through
-                        social media, I am always pushing the boundaries of what's possible.</p>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Electromechanical</h3>
+                    <p>Expert equipment installation and maintenance for all building systems.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Painting & Decor</h3>
+                    <p>Professional painting contracting for interiors and exteriors.</p>
+                </div>
+                 <!-- Service 4 -->
+                 <div class="service-card">
+                    <div class="service-icon">🧱</div>
+                    <h3>Flooring & Tiling</h3>
+                    <p>High-quality floor and wall tiling works with precision.</p>
+                </div>
+                 <!-- Service 5 -->
+                 <div class="service-card">
+                    <div class="service-icon">🔨</div>
+                    <h3>Carpentry</h3>
+                    <p>Custom carpentry and wood works for residential and commercial.</p>
+                </div>
+                 <!-- Service 6 -->
+                 <div class="service-card">
+                    <div class="service-icon">🏗️</div>
+                    <h3>False Ceiling</h3>
+                    <p>Modern false ceiling and light partition installations.</p>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 2rem;">
+                <a href="services.html" class="btn btn-outline" style="border-color: var(--color-primary); color: var(--color-primary);">View All 10 Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container grid grid-2" style="align-items: center;">
+            <div class="about-text">
+                <h2>Why Choose SMD Technical Services?</h2>
+                <p style="margin-bottom: 1rem;">We are a dedicated team of professionals committed to delivering top-tier maintenance and contracting solutions across Dubai.</p>
+                <ul class="check-list">
+                    <li>✅ Experienced & Licensed Technicians</li>
+                    <li>✅ 24/7 Breakdown Support</li>
+                    <li>✅ Competitive Pricing</li>
+                    <li>✅ Quality Workmanship Guaranteed</li>
+                </ul>
+                <a href="about.html" class="btn btn-primary" style="margin-top: 1.5rem;">More About Us</a>
+            </div>
+            <div class="about-image">
+                <!-- Placeholder for About Image, maybe use an artifact later -->
+                <div style="background-color: #ddd; width: 100%; height: 350px; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-md);">
+                    <span style="color: #666;">[Workspace Image / Team Photo]</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Expertise Section -->
-    <section id="expertise" class="section">
+    <!-- Call to Action -->
+    <section class="cta-section section-padding text-center">
         <div class="container">
-            <h2 class="section-title">My Expertise</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <div class="skill-icon"><i class="fa-solid fa-robot"></i></div>
-                    <h3 class="skill-title">AI Agent Builder</h3>
-                    <p class="skill-desc">Designing and developing autonomous agents that automate tasks and solve
-                        complex problems.</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon"><i class="fa-solid fa-video"></i></div>
-                    <h3 class="skill-title">AI Video Creator</h3>
-                    <p class="skill-desc">Producing high-quality, AI-enhanced video content that captivates and informs
-                        audiences.</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon"><i class="fa-solid fa-hashtag"></i></div>
-                    <h3 class="skill-title">Social Media Influencer</h3>
-                    <p class="skill-desc">Growing communities and driving engagement through authentic and consistent
-                        tech content.</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon"><i class="fa-solid fa-bullhorn"></i></div>
-                    <h3 class="skill-title">Personal Brand Promotor</h3>
-                    <p class="skill-desc">Helping others establish their digital presence and voice in the crowded
-                        online space.</p>
-                </div>
+            <h2>Ready to Upgrade Your Facility?</h2>
+            <p>Contact us today for a consultation or urgent maintenance request.</p>
+            <div style="margin-top: 1.5rem; font-size: 1.2rem; font-weight: 700;">
+                📞 04 2808646 | 📱 +971-556464963
             </div>
+            <a href="contact.html" class="btn btn-primary" style="margin-top: 2rem;">Contact Us Now</a>
         </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="section">
-        <div class="container">
-            <h2 class="section-title">Recent Projects</h2>
-            <div class="portfolio-grid">
-                <!-- Example Project 1 -->
-                <div class="project-card">
-                    <a href="https://youtube.com/@bhooombhooom1876?si=JkPJRRPMF7hstyMB" target="_blank"
-                        style="text-decoration: none; color: inherit;">
-                        <div class="project-img"
-                            style="background: linear-gradient(45deg, #111, #222); display: flex; center; align-items: center; justify-content: center;">
-                            <i class="fa-brands fa-youtube" style="font-size: 3rem; color: #333;"></i>
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-title">Tech Reviews Channel</h3>
-                            <div class="project-tags">
-                                <span class="tag">Content Consumption</span>
-                                <span class="tag">Review</span>
-                            </div>
-                            <p style="color: grey; font-size: 0.9rem; margin-top: 0.5rem;">A YouTube channel dedicated
-                                to reviewing the latest AI tools and gadgets.</p>
-                        </div>
-                    </a>
-                </div>
-                <!-- Example Project 2 -->
-                <div class="project-card">
-                    <div class="project-img"
-                        style="background: linear-gradient(45deg, #111, #222); display: flex; center; align-items: center; justify-content: center;">
-                        <i class="fa-solid fa-brain" style="font-size: 3rem; color: #333;"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Custom AI Agent</h3>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">LLMs</span>
-                        </div>
-                        <p style="color: grey; font-size: 0.9rem; margin-top: 0.5rem;">An autonomous research agent
-                            built to aggregate tech news.</p>
-                    </div>
-                </div>
-                <!-- Example Project 3 -->
-                <div class="project-card">
-                    <div class="project-img"
-                        style="background: linear-gradient(45deg, #111, #222); display: flex; center; align-items: center; justify-content: center;">
-                        <i class="fa-solid fa-users" style="font-size: 3rem; color: #333;"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-title">Brand Growth Strategy</h3>
-                        <div class="project-tags">
-                            <span class="tag">Marketing</span>
-                            <span class="tag">Strategy</span>
-                        </div>
-                        <p style="color: grey; font-size: 0.9rem; margin-top: 0.5rem;">A comprehensive guide and
-                            consultancy for emerging tech influencers.</p>
-                    </div>
-                </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid grid-3">
+            <div>
+                <a href="index.html" class="logo" style="color: white; margin-bottom: 1rem; display:block;">
+                    SMD <span style="color: var(--color-secondary);">Technical Services</span>
+                </a>
+                <p>PO Box 115638, Dubai, UAE</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul style="line-height: 2;">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Info</h4>
+                <ul style="line-height: 1.8;">
+                    <li>📧 <a href="mailto:smd.ts01@gmail.com">smd.ts01@gmail.com</a></li>
+                    <li>📞 04 2808646</li>
+                    <li>📠 04 2808696</li>
+                    <li>📱 +971-556464963</li>
+                </ul>
             </div>
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container contact-container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 2rem;">
-                Want to collaborate on an AI project or need help boosting your personal brand? Drop me a message!
-            </p>
-            <a href="mailto:contact@srinivasvelpula.com" class="btn">Say Hello <i class="fa-solid fa-envelope"
-                    style="margin-left: 0.5rem;"></i></a>
-
-            <div class="social-links">
-                <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
-                <a href="https://www.instagram.com/nyra_aivo?utm_source=qr&igsh=dTVncHAxYWp3ZjAy" target="_blank"
-                    class="social-icon"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://youtube.com/@bhooombhooom1876?si=JkPJRRPMF7hstyMB" target="_blank"
-                    class="social-icon"><i class="fa-brands fa-youtube"></i></a>
-                <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2024 Srinivas Velpula. All rights reserved.</p>
+        <div class="text-center copyright">
+            <p>&copy; 2025 SMD TECHNICAL SERVICES L.L.C. All Rights Reserved.</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
-</body>
+    <script src="js/main.js"></script>
+    
+    <!-- Hero & Footer Inline CSS for specific section backgrounds -->
+    <style>
+        .hero {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 8rem 0 5rem;
+            position: relative;
+            background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1581094794329-cd1096a78432?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); /* Placeholder from unsplash for industrial look */
+            background-size: cover;
+            background-position: center;
+        }
 
+        .cta-section {
+            background-color: var(--color-primary);
+            color: white;
+        }
+
+        .footer {
+            background-color: #0B1120;
+            color: #94A3B8;
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer h4 { color: white; }
+        .footer a:hover { color: var(--color-secondary); }
+        .copyright { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #1E293B; font-size: 0.9rem; }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-medium);
+            border: 1px solid var(--color-border);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--color-secondary);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .check-list li {
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+    </style>
+
+</body>
 </html>
