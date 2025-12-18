@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - SMD Technical Services L.L.C</title>
+    <meta name="description"
+        content="Explore our wide range of services including HVAC, Electromechanical, Tiling, Painting, Carpentry, and more in Dubai.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 6rem 0 3rem;
+            text-align: center;
+        }
+
+        .service-detail-card {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            transition: var(--transition-medium);
+        }
+
+        .service-detail-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--color-secondary);
+        }
+
+        .service-img {
+            height: 200px;
+            background-color: #E2E8F0;
+            display: flex;
+            /* Placeholder center */
+            align-items: center;
+            justify-content: center;
+            color: #64748B;
+            font-size: 3rem;
+        }
+
+        .service-content {
+            padding: 1.5rem;
+        }
+
+        .service-content h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                SMD <span>Technical Services</span>
+            </a>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="industries.html" class="nav-link">Industries</a></li>
+                    <li><a href="contact.html" class="nav-link btn btn-primary"
+                            style="color: var(--color-primary);">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    &#9776;
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Professional Services</h1>
+            <p>Comprehensive technical solutions for all your building needs.</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="section-padding">
+        <div class="container grid grid-3">
+
+            <!-- 1. AC -->
+            <div class="service-detail-card">
+                <div class="service-img">❄️</div>
+                <div class="service-content">
+                    <h3>Air Conditioning & Ventilation</h3>
+                    <p>Installation, maintenance, and air filtration systems. We ensure your environment stays cool and
+                        healthy.</p>
+                </div>
+            </div>
+
+            <!-- 2. Systems -->
+            <div class="service-detail-card">
+                <div class="service-img">⚙️</div>
+                <div class="service-content">
+                    <h3>Systems Installation</h3>
+                    <p>Complete installation and maintenance of building management and technical systems.</p>
+                </div>
+            </div>
+
+            <!-- 3. Electromechanical -->
+            <div class="service-detail-card">
+                <div class="service-img">⚡</div>
+                <div class="service-content">
+                    <h3>Electromechanical Works</h3>
+                    <p>Expert handling of electromechanical equipment setup and ongoing maintenance.</p>
+                </div>
+            </div>
+
+            <!-- 4. Metal Parts -->
+            <div class="service-detail-card">
+                <div class="service-img">🏗️</div>
+                <div class="service-content">
+                    <h3>Metal Parts & Erections</h3>
+                    <p>Specialized contracting for metal parts erection and structural support.</p>
+                </div>
+            </div>
+
+            <!-- 5. Tiling -->
+            <div class="service-detail-card">
+                <div class="service-img">🧱</div>
+                <div class="service-content">
+                    <h3>Floor & Wall Tiling</h3>
+                    <p>Precision tiling works for kitchens, bathrooms, floors, and walls.</p>
+                </div>
+            </div>
+
+            <!-- 6. Painting -->
+            <div class="service-detail-card">
+                <div class="service-img">🎨</div>
+                <div class="service-content">
+                    <h3>Painting Contracting</h3>
+                    <p>Interior and exterior painting services using high-quality materials.</p>
+                </div>
+            </div>
+
+            <!-- 7. Carpentry -->
+            <div class="service-detail-card">
+                <div class="service-img">🪚</div>
+                <div class="service-content">
+                    <h3>Carpentry Works</h3>
+                    <p>Custom woodwork, furniture repair, and joinery services.</p>
+                </div>
+            </div>
+
+            <!-- 8. False Ceiling -->
+            <div class="service-detail-card">
+                <div class="service-img">🏠</div>
+                <div class="service-content">
+                    <h3>False Ceiling & Partitions</h3>
+                    <p>Modern false ceiling designs and light partition installations.</p>
+                </div>
+            </div>
+
+            <!-- 9. Mason -->
+            <div class="service-detail-card">
+                <div class="service-img">🧱</div>
+                <div class="service-content">
+                    <h3>Mason Works</h3>
+                    <p>Skilled masonry for brickwork, plastering, and concrete repairs.</p>
+                </div>
+            </div>
+
+            <!-- 10. Sub Contracting / Helper -->
+            <div class="service-detail-card">
+                <div class="service-img">👷</div>
+                <div class="service-content">
+                    <h3>Manpower & Sub-Contracting</h3>
+                    <p>Providing skilled helpers and sub-contracting support for large projects.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid grid-3">
+            <div>
+                <a href="index.html" class="logo" style="color: white; margin-bottom: 1rem; display:block;">
+                    SMD <span style="color: var(--color-secondary);">Technical Services</span>
+                </a>
+                <p>PO Box 115638, Dubai, UAE</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul style="line-height: 2;">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Info</h4>
+                <ul style="line-height: 1.8;">
+                    <li>📧 <a href="mailto:smd.ts01@gmail.com">smd.ts01@gmail.com</a></li>
+                    <li>📞 04 2808646</li>
+                    <li>📠 04 2808696</li>
+                    <li>📱 +971-556464963</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center copyright">
+            <p>&copy; 2025 SMD TECHNICAL SERVICES L.L.C. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

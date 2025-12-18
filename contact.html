@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SMD Technical Services L.L.C</title>
+    <meta name="description"
+        content="Get in touch with SMD Technical Services for quotes and inquiries. Call +971-556464963 or email smd.ts01@gmail.com.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 6rem 0 3rem;
+            text-align: center;
+        }
+
+        .contact-box {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            height: 100%;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .icon-circle {
+            width: 40px;
+            height: 40px;
+            background-color: var(--color-light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-secondary);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                SMD <span>Technical Services</span>
+            </a>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="industries.html" class="nav-link">Industries</a></li>
+                    <li><a href="contact.html" class="nav-link active btn btn-primary"
+                            style="color: var(--color-primary);">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    &#9776;
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We are here to help with your maintenance and contracting needs.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section-padding">
+        <div class="container grid grid-2">
+
+            <!-- Contact Info -->
+            <div class="contact-box">
+                <h3 style="margin-bottom: 1.5rem;">Get In Touch</h3>
+
+                <div class="contact-info-item">
+                    <div class="icon-circle">📞</div>
+                    <div>
+                        <strong>Phone</strong>
+                        <p>04 2808646</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="icon-circle">📱</div>
+                    <div>
+                        <strong>Mobile / WhatsApp</strong>
+                        <p>+971 55 646 4963</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="icon-circle">📧</div>
+                    <div>
+                        <strong>Email</strong>
+                        <p>smd.ts01@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="icon-circle">📠</div>
+                    <div>
+                        <strong>Fax</strong>
+                        <p>04 2808696</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <div class="icon-circle">📍</div>
+                    <div>
+                        <strong>Address</strong>
+                        <p>PO Box 115638<br>Dubai, United Arab Emirates</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-box">
+                <h3 style="margin-bottom: 1.5rem;">Send a Message</h3>
+                <form action="#" onsubmit="alert('Thank you! Your message has been sent (simulated).'); return false;">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Required</label>
+                        <select id="service">
+                            <option value="">Select a Service</option>
+                            <option value="AC">AC & Ventilation</option>
+                            <option value="Electro">Electromechanical</option>
+                            <option value="Painting">Painting</option>
+                            <option value="Tiling">Floor/Wall Tiling</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid grid-3">
+            <div>
+                <a href="index.html" class="logo" style="color: white; margin-bottom: 1rem; display:block;">
+                    SMD <span style="color: var(--color-secondary);">Technical Services</span>
+                </a>
+                <p>PO Box 115638, Dubai, UAE</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul style="line-height: 2;">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Info</h4>
+                <ul style="line-height: 1.8;">
+                    <li>📧 <a href="mailto:smd.ts01@gmail.com">smd.ts01@gmail.com</a></li>
+                    <li>📞 04 2808646</li>
+                    <li>📠 04 2808696</li>
+                    <li>📱 +971-556464963</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center copyright">
+            <p>&copy; 2025 SMD TECHNICAL SERVICES L.L.C. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

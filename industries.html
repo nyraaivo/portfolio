@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industries Served - SMD Technical Services L.L.C</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 6rem 0 3rem;
+            text-align: center;
+        }
+
+        .service-detail-card {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            transition: var(--transition-medium);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-detail-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--color-secondary);
+        }
+
+        .service-img {
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        .service-content {
+            padding: 1.5rem;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">SMD <span>Technical Services</span></a>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="industries.html" class="nav-link active">Industries</a></li>
+                    <li><a href="contact.html" class="nav-link btn btn-primary"
+                            style="color: var(--color-primary);">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">&#9776;</div>
+            </nav>
+        </div>
+    </header>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Industries We Serve</h1>
+            <p>Tailored technical solutions for diverse sectors across the UAE.</p>
+        </div>
+    </section>
+
+    <!-- Industries Grid -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="grid grid-3">
+
+                <!-- Residential -->
+                <div class="service-detail-card">
+                    <div class="service-img" style="background-color: #e0f2fe; color: #0284c7;">🏠</div>
+                    <div class="service-content">
+                        <h3>Residential Towers & Villas</h3>
+                        <p>Complete maintenance for apartments, villas, and residential complexes. From AC repair to
+                            plumbing and painting, we ensure homes are safe and comfortable.</p>
+                    </div>
+                </div>
+
+                <!-- Commercial -->
+                <div class="service-detail-card">
+                    <div class="service-img" style="background-color: #fef3c7; color: #d97706;">🏢</div>
+                    <div class="service-content">
+                        <h3>Commercial Offices</h3>
+                        <p>Reliable facility management for office buildings. We handle electrical systems, partition
+                            works, and HVAC to keep businesses running smoothly.</p>
+                    </div>
+                </div>
+
+                <!-- Industrial -->
+                <div class="service-detail-card">
+                    <div class="service-img" style="background-color: #f1f5f9; color: #475569;">🏭</div>
+                    <div class="service-content">
+                        <h3>Industrial & Warehouses</h3>
+                        <p>Heavy-duty maintenance for industrial zones. Specialized in electromechanical installations,
+                            metal erection, and high-ceiling works.</p>
+                    </div>
+                </div>
+
+                <!-- Retail -->
+                <div class="service-detail-card">
+                    <div class="service-img" style="background-color: #fae8ff; color: #d8b4fe;">🛍️</div>
+                    <div class="service-content">
+                        <h3>Retail & Shopping Malls</h3>
+                        <p>Ensuring pristine environments for shoppers. We provide aesthetic painting, tiling, and
+                            lighting solutions for retail outlets.</p>
+                    </div>
+                </div>
+
+                <!-- Hospitality -->
+                <div class="service-detail-card">
+                    <div class="service-img" style="background-color: #ffe4e6; color: #f43f5e;">🏨</div>
+                    <div class="service-content">
+                        <h3>Hospitality & Hotels</h3>
+                        <p>Premium maintenance services for hotels. Focus on guest comfort with rapid breakdown response
+                            for AC and plumbing issues.</p>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="service-detail-card">
+                    <div class="service-img" style="background-color: #dcfce7; color: #16a34a;">🏫</div>
+                    <div class="service-content">
+                        <h3>Education & Schools</h3>
+                        <p>Safe and compliant technical works for schools and universities. Regular maintenance
+                            contracts for safe learning environments.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section-padding text-center">
+        <div class="container">
+            <h2>Partner With Us for Your Industry</h2>
+            <p>We understand the unique challenges of your sector.</p>
+            <a href="contact.html" class="btn btn-outline"
+                style="margin-top: 1.5rem; border-color: white; color: white;">Get a Custom Proposal</a>
+        </div>
+    </section>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
